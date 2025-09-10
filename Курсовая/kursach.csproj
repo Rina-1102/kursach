@@ -1,0 +1,24 @@
+<!-- Файл проекта для .NET приложения -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Группа свойств проекта -->
+  <PropertyGroup>
+    <!-- Тип выходного файла - консольное приложение -->
+    <OutputType>Exe</OutputType>
+    <!-- Целевая версия .NET - 7.0 -->
+    <TargetFramework>net7.0</TargetFramework>
+    <!-- Включение неявных using директив -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Включение поддержки nullable ссылочных типов -->
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- Группа зависимостей проекта -->
+  <ItemGroup>
+    <!-- Пакет для внедрения зависимостей -->
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+    <!-- Пакет для работы с SQL Server -->
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+</Project>

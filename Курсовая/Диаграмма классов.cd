@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Объявление XML-документа с указанием версии и кодировки -->
+<!-- Диаграмма классов системы - корневой элемент диаграммы -->
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <!-- Основной сервис приложения - класс Service -->
+  <Class Name="kursach.Service" Collapsed="true">
+    <!-- Позиция и размер элемента на диаграмме -->
+    <Position X="1.75" Y="3.25" Width="1.5" />
+    <!-- Идентификатор типа для связи с исходным кодом -->
+    <TypeIdentifier>
+      <!-- Хэш-код для идентификации типа -->
+      <HashCode>AAAACAAAAAABAAAACAAAAAAAAAAAAACAAogAQAAAAAA=</HashCode>
+      <!-- Путь к файлу с исходным кодом -->
+      <FileName>Service.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  
+  <!-- Сервис управления приемом заявок - класс AdmissionService -->
+  <Class Name="kursach.AdmissionService" Collapsed="true">
+    <!-- Позиция элемента на диаграмме -->
+    <Position X="1.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABAAAAABAAABAAAAAAAACAAAAAQBAAAAA=</HashCode>
+      <FileName>AdmissionService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  
+  <!-- Класс заявки абитуриента - класс Application -->
+  <Class Name="kursach.Application" Collapsed="true">
+    <Position X="1.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAEAAAAAAAAAAEAAEAAAEAAAAAABAAAAAEAAA=</HashCode>
+      <FileName>base classes\Application.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  
+  <!-- Класс экзамена - класс Exam -->
+  <Class Name="kursach.Exam" Collapsed="true">
+    <Position X="1.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAIAEACAAAAA=</HashCode>
+      <FileName>base classes\Exam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  
+  <!-- Класс специальности - класс Specialty -->
+  <Class Name="kursach.Specialty" Collapsed="true">
+    <Position X="1.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAAAAEAAAAAgAAAAAAQAAAiAAAAABAAAAAAAAA=</HashCode>
+      <FileName>base classes\Specialty.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  
+  <!-- Класс студента - класс Student -->
+  <Class Name="kursach.Student" Collapsed="true">
+    <Position X="1.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAEAAgAAAAAAAAAACAACAAAAAAAAAAACAAgAAAAAQ=</HashCode>
+      <FileName>base classes\Student.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  
+  <!-- Меню управления заявками - класс ApplicationMenu -->
+  <Class Name="kursach.menus.ApplicationMenu" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAEAAAAAAQAkBAAAAAAAIAAAAAAAAAAAAwCgAAAAA=</HashCode>
+      <FileName>menus\ApplicationMenu.cs</FileName>
+    </TypeIdentifier>
+    <!-- Элемент "леденец" для отображения наследования -->
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Меню создания студента - класс CreateStudentMenu -->
+  <Class Name="kursach.menus.CreateStudentMenu" Collapsed="true">
+    <Position X="7.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAkAgAAIAAAAQAAAEAFAgAAAQCAAAAAA=</HashCode>
+      <FileName>menus\CreateStudentMenu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  
+  <!-- Меню управления экзаменами - класс ExamMenu -->
+  <Class Name="kursach.menus.ExamMenu" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAQAAAAkAAAAAAAAAAAAAAAAAAACAwCgAAAAA=</HashCode>
+      <FileName>menus\ExamMenu.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Главное меню приложения - класс MainMenu -->
+  <Class Name="kursach.menus.MainMenu" Collapsed="true" BaseTypeListCollapsed="true">
+  <Position X="5.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAkAAAAAAAAAAAAAAAAAAAAAwCAAAAAE=</HashCode>
+      <FileName>menus\MainMenu.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Меню управления специальностями - класс SpecialtyMenu -->
+  <Class Name="kursach.menus.SpecialtyMenu" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAQAkAAAAAAAAAAAAAAAAAAAAAwCgAAAAA=</HashCode>
+      <FileName>menus\SpecialtyMenu.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Меню заявок студента - класс StudentApplicationMenu -->
+  <Class Name="kursach.menus.StudentApplicationMenu" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAEAAAAAAQAkBAAAAAAAAAAAAAAAAAAAAwCgAAAAA=</HashCode>
+      <FileName>menus\StudentApplicationMenu.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Меню управления студентами - класс StudentMenu -->
+  <Class Name="kursach.menus.StudentMenu" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="5.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAQAkAAAAAAAAAAAAAAAAAAAAAwCgAAAAA=</HashCode>
+      <FileName>menus\StudentMenu.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.25" Collapsed="true" />
+  </Class>
+  
+  <!-- Репозиторий для работы с заявками - класс ApplicationRepository -->
+  <Class Name="kursach.ApplicationRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="3.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAgAAAAAACAABAAAEAAAACAgAAAAAAAIA=</HashCode>
+      <FileName>repositories\ApplicationRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Репозиторий для работы со специальностями - класс SpecialtyRepository -->
+  <Class Name="kursach.SpecialtyRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="3.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAAAAAAAAAAABAACEAAAACAgAAAAAAAIA=</HashCode>
+      <FileName>repositories\SpecialtyRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Репозиторий для работы со студентами - класс StudentRepository -->
+  <Class Name="kursach.StudentRepository" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="3.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAIAAAAAAAAAAAAAAABAAAEAAAACAgAAAAAAAIA=</HashCode>
+      <FileName>repositories\StudentRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Класс загрузки заявок из базы данных - класс LoadApplications -->
+  <Class Name="kursach.LoadApplications" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7" Y="3.5" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABgAAAAEAAAAAAAAAAAAAAAAAACAAE=</HashCode>
+      <FileName>database\load\LoadApplications.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Класс загрузки экзаменов из базы данных - класс LoadExams -->
+  <Class Name="kursach.LoadExams" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7" Y="4" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAAAAEAAAAAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>database\load\LoadExams.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Класс загрузки специальностей из базы данных - класс LoadSpecialties -->
+  <Class Name="kursach.LoadSpecialties" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7" Y="4.5" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAAAAEAAAAAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>database\load\LoadSpecialties.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Класс загрузки студентов из базы данных - класс LoadStudents -->
+  <Class Name="kursach.LoadStudents" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7" Y="5" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAAAAEAAAAAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>database\load\LoadStudents.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Класс обновления заявок в базе данных - класс UpdateApplicationDB -->
+  <Class Name="kursach.UpdateApplicationDB" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.5" Y="3.5" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAQAAAAAAgAAAAAAAAAAAAA=</HashCode>
+      <FileName>database\update\UpdateApplicationDB.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Класс обновления экзаменов в базе данных - класс UpdateExamDB -->
+  <Class Name="kursach.UpdateExamDB" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.5" Y="4" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAAAAAAAAAAAQAAAAAAgAAAAAAAAAAAAA=</HashCode>
+      <FileName>database\update\UpdateExamDB.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Класс обновления студентов в базе данных - класс UpdateStudentDB -->
+  <Class Name="kursach.UpdateStudentDB" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.5" Y="4.5" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAAAAAACAAAAAQAAAAAAgAAEAAAAAAAAAA=</HashCode>
+      <FileName>database\update\UpdateStudentDB.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  
+  <!-- Основной класс базы данных - класс Database -->
+  <Class Name="kursach.Database" Collapsed="true">
+    <Position X="7.75" Y="2.5" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAAAAAAAAAAABAAAAAAAQEAAAAAAAAAAAAAA=</HashCode>
+      <FileName>database\Database.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  
+  <!-- Интерфейс меню - интерфейс IMenu -->
+  <Interface Name="kursach.menus.IMenu" Collapsed="true">
+    <Position X="8" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAkAAAAAAAAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>menus\IMenu.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  
+  <!-- Обобщенный интерфейс репозитория - интерфейс IRepository<T> -->
+  <Interface Name="kursach.IRepository&lt;T&gt;" Collapsed="true">
+    <Position X="3.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAAAAAAAAAAABAAAEAAAACAgAAAAAAAIA=</HashCode>
+      <FileName>repositories\IRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  
+  <!-- Интерфейс загрузки данных - интерфейс ILoad<T, R> -->
+  <Interface Name="kursach.ILoad&lt;T, R&gt;" Collapsed="true">
+    <Position X="7" Y="3" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>database\load\ILoad.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  
+  <!-- Интерфейс обновления базы данных - интерфейс IUpdateDB<T, R> -->
+  <Interface Name="kursach.IUpdateDB&lt;T, R&gt;" Collapsed="true">
+    <Position X="8.5" Y="3" Width="1.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAQAAAAAAgAAAAAAAAAAAAA=</HashCode>
+      <FileName>database\update\IUpdateDB.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  
+  <!-- Настройки шрифта диаграммы -->
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
